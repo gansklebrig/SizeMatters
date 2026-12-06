@@ -1,0 +1,6 @@
+{
+ "versionCode": 103,
+ "versionName": "1.2.3",
+ "notes": "Der Knopf beendet jetzt auch Apps, die die Kamera festhalten, und öffnet sie erst, wenn sie wirklich frei ist. Neu: „Letzter Befund“ zeigt, was die Kamera blockiert hat.",
+ "apk": "Kamera-1.2.3.apk"
+}

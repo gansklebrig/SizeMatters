@@ -1,0 +1,8 @@
+{
+ "versionCode": 4,
+ "versionName": "1.2.4",
+ "notes": "Neu: Ergebnis nach Art getrennt – oben Fotos, Videos, Musik oder Alle wählen; Liste, Zähler und Löschen gelten nur für die gewählte Art.",
+ "exe": "DoppeltWeg-1.2.4.exe",
+ "size": 26786973,
+ "sha256": "d7f7b9ffb530f80f44c7a27a0bcf010e57b910769d58c5cd35de35e94659777f"
+}
