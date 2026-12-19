@@ -1,0 +1,6 @@
+{
+ "versionCode": 115,
+ "versionName": "4.6.15",
+ "notes": "Kein Schadsoftware-Alarm mehr beim Installieren: Die App legt die neue Fassung in Downloads, installiert wird vom System.",
+ "apk": "Format-4.6.15.apk"
+}

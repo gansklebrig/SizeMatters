@@ -1,0 +1,6 @@
+{
+ "versionCode": 136,
+ "versionName": "2.8.36",
+ "notes": "Kein Schadsoftware-Alarm mehr beim Installieren: Die App legt die neue Fassung in Downloads, installiert wird vom System.",
+ "apk": "Doppelt-2.8.36.apk"
+}
