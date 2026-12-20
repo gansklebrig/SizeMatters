@@ -1,0 +1,7 @@
+{
+ "versionCode": 109,
+ "versionName": "0.3.9",
+ "apk": "Taschen-DJ-0.3.9.apk",
+ "sha256": "4df81333e78b3ebc2ed87dab2846e906acb87b59a02688e30c86e3ccde826a72",
+ "notes": "0.3: Tastenleiste zeigt immer, was die Tasten tun · A = Sync, B = Cue, SELECT+←/→ = Übergang mit einem Druck · Menü mit Übersicht, ←→ ändert Werte · Downloads-Seite und ⬇-Anzeige im Pult · Analyse am PC (Tonart!) · Kurz-Einführung"
+}
